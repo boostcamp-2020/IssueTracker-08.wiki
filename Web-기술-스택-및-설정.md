@@ -3,6 +3,13 @@
 * node.js
 * database : MySQL 5.7.31
 
+###  폴더 구조
+- `api` : API 로직 처리
+    - `폴더명/이름.router.js` : 요청이 들어온 uri에 매칭되는 컨트롤러로 전달
+    - `폴더명/이름.controller.js` : json 결과 return , 관련 서비스 로직은 서비스에 전달
+    - `폴더명/이름.service.js` : 실제 Datebase와 연결 & query 수행 후 결과 리턴 
+    - `utils` : query문, success/fail format 등 공통적으로 사용되는 부분 모아둔 디렉토리 
+
 # Front-end
 
 * react
