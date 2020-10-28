@@ -54,7 +54,45 @@
 ## Day3 Scrum
 <details>
   <summary>칭찬하기</summary>
+### 🐲님 칭찬하기 👏
+- 🐹 : Wiki도 먼저 나셔서 정리해주시고 분위기를 활기차게 만들어주셔서 너무 좋아요~ 쵝오 :+1:
+- 🐳 : 밝으셔서 너무 부러워요~! 정리하시는 것도 꼼꼼하시고 대단하십니다! 👍
+- 🐕 : 항상 밝으셔서 좋습니다. 8조의 분위기 메이커 👍
+- 🐼 : 문서정리도 먼저 해주시고 항상 분위기를 좋게 만들어 주셨어요!
 </details>
 <details>
   <summary>Scrum</summary>
+### 어제 한 일
+- 공통
+    - 팀명 정하기
+    - 스프린트 업무 나누기
+    - 각자 역할/업무 분배 후 스프레드시트 업데이트
+    - 부서 별 프로젝트 환경 설정
+    - Branch 전략 확인 후 branch 생성
+- JS 부서
+    - 백엔드 프로젝트 구조 논의하기
+    - 서버 세팅
+    - DB ERD 설계
+    - 노드 프로젝트 생성
+- iOS 부서
+    - Github branch
+    - Signin View 제작
+    - rebase 테스트
+    - Storyboard 등 충돌 났을 때 해결
+
+### 오늘 할 일
+- JS 부서
+    - 코딩 컨벤션 정하기
+    - vscode 익스텐션 통합 설치 및 설정하기
+    - 로그인 Backend 개발하기 !
+- iOS 부서
+    - Storyboard 제작 (View 및 Segue 연결)
+    - issue design 패턴 채택 후 제작(Clean-Swift/CleanStore 참고)
+    
+### 논의 및 결과
+- keychain을 써야할 지의 여부는 서버가 만들어지고 다시 논의할 계획
+- 중복되고 재사용성을 높일 수 있는 방법을 더 고안해보자
+
+### 회고
+- Git 충돌이 제일 싫었는데 막상 겪어보니 더 싫어졌다
 </details>
