@@ -8,5 +8,5 @@
 * [일정](https://docs.google.com/spreadsheets/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?ts=5f966e30#gid=407427368)
 
 # 스크럼
-* [Day2]()
-* [Day3]()
+* [Day2](https://github.com/boostcamp-2020/IssueTracker-08/wiki/DAILY-SCRUM)
+* [Day3](https://github.com/boostcamp-2020/IssueTracker-08/wiki/DAILY-SCRUM)
