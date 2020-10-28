@@ -49,12 +49,12 @@
       plugins: ["prettier"],
       extends: ["airbnb-base", "plugin:prettier/recommended"],
       parserOptions: {
-        ecmaVersion: 7, // ECMAScript 버전 설정
+        ecmaVersion: 7,
       },
       env: {
         es6: true,
-        browser: true, // 브라우저에서 사용하는 document 같은 객체를 사용할 수 있게 합니다.
-        node: true, // node에서 console 같은 전역변수를 사용할 수 있게 합니다.
+        browser: true,
+        node: true,
       },
       rules: {
         "prettier/prettier": "error",
