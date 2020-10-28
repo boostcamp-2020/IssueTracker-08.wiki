@@ -39,11 +39,12 @@
   * eslint 설치
 
   * eslint 설정
-   - eslint-config-prettier: eslint랑 prettier가 충돌할 때, eslint 규칙을 끄는 역할 담당
-   - eslint-plugin-prettier: prettier에서 제공해주는 것으로, eslint와 prettier를 한 방에 돌려주는 역할
+   - `eslint-config-prettier`: eslint랑 prettier가 충돌할 때, eslint 규칙을 끄는 역할 담당
+   - `eslint-plugin-prettier`: prettier에서 제공해주는 것으로, eslint와 prettier를 한 방에 돌려주는 역할
+   <br/> 
 
+    > 파일 명: .eslintrc.js
     ```javascript
-    .eslintrc.js
     module.exports = {
       plugins: ["prettier"],
       extends: ["airbnb-base", "plugin:prettier/recommended"],
