@@ -9,4 +9,4 @@
 * [요구사항 분석](https://docs.google.com/spreadsheets/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?ts=5f966e30#gid=0)
 * [일정](https://docs.google.com/spreadsheets/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?ts=5f966e30#gid=407427368)
 
-# 스크럼(https://github.com/boostcamp-2020/IssueTracker-08/wiki/DAILY-SCRUM)
+# [스크럼](https://github.com/boostcamp-2020/IssueTracker-08/wiki/DAILY-SCRUM)
