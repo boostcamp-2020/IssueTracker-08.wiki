@@ -1,4 +1,4 @@
-### IssueTracker Group 08
+### 🚀 IssueTracker-08
 [개요](https://github.com/boostcamp-2020/IssueTracker-08/wiki)
 <details>
   <summary>기획서</summary>
@@ -11,6 +11,6 @@
   </div>
 </details>
 
-### 📃Documents
+### 📃 Documents
 - [DB 명세서 & 스키마](https://github.com/boostcamp-2020/IssueTracker-08/issues/15)
 - [API 명세서]()
