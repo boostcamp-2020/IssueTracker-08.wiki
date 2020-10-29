@@ -1,4 +1,6 @@
-# Team08
+## ✨ Welcome to Team08 Issue Tracker !
+> IssueTracker-08 Wiki 입니다!
+
 ### Team Rules
 * [Team Ground Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Team-Ground-Rules)
 * [Github Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Github-Rules)
