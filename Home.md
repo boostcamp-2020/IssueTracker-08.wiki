@@ -3,6 +3,15 @@
 
 <br />
 
+###  🔥 멋쨍이 개발자들
+  - `J018 권예지` : 🐳
+  - `J029 김도연` : 🐹
+  - `J129 윤영우` : 🐕
+  - `S012 김영렬` : 🐼
+  - `S055 조수정` : 🐲
+
+<br />
+
 ### 🚀 Team Rules
 * [Team Ground Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Team-Ground-Rules)
 * [Github Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Github-Rules)
