@@ -1,92 +1,16 @@
-### IssueTracker Group 8
-[개요](https://github.com/boostcamp-2020/IssueTracker-8/wiki)
+### IssueTracker Group 08
+[개요](https://github.com/boostcamp-2020/IssueTracker-08/wiki)
 <details>
   <summary>기획서</summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C">iOS</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B8%B0%ED%9A%8D%EC%84%9C">WEB</a> </li>
+      <li> <a href="https://docs.google.com/spreadsheets/u/1/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?usp=sharing">Issue Tracker 08 - Requirements</a></li>
+      <li> <a href="">iOS</a> </li>
+      <li> <a href="">WEB</a> </li>
     </ul>
   </div>
 </details>
 
 ### 📃Documents
-- [DB 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/DataBase-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [Lint Tools]()
-- [API 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C)
-<details>
-  <summary>기술 스택</summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0">iOS 사용기술</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0">WEB 사용기술</a> </li>
-    </ul>
-  </div>
-</details>
-
-### 🤙이것만은 지켜요🤝
-[Ground Rules](https://github.com/boostcamp-2020/IssueTracker-3/wiki/Ground-Rules)  
-[Branch Strategy](https://github.com/boostcamp-2020/IssueTracker-3/wiki/branch-strategy)  
-[Commit Message](https://github.com/boostcamp-2020/IssueTracker-3/wiki/Commit-message-Convention)
-<details>
-  <summary>Code Convention</summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-Convention">iOS Convention</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-Coding-Convention">WEB Convention</a> </li>
-    </ul>
-  </div>
-</details>
-
-### 데일리 스크럼
-<details>
-  <summary><b>Week 1</b></summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10-26-20 day01 스크럼</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday02%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10-27-20 day02 스크럼</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday03%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10-28-20 day03 스크럼</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday04%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10-28-20 day04 스크럼</a> </li>
-    </ul>
-  </div>
-</details>
-<details>
-  <summary><b>Week 2</b></summary>
-  <div markdown="1">
-    <ul>
-    </ul>
-  </div>
-</details>
-<details>
-  <summary><b>Week 3</b>💯</summary>
-  <div markdown="1">
-    <ul>
-    </ul>
-  </div>
-</details>
-
-### 데일리 회의록
-<details>
-  <summary><b>Week 1</b></summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">10-26-20 day01 회의록</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday02%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">10-27-20 day02 회의록</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday03%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">10-28-20 day03 회의록</a> </li>
-    </ul>
-  </div>
-</details>
-<details>
-  <summary><b>Week 2</b></summary>
-  <div markdown="1">
-    <ul>
-    </ul>
-  </div>
-</details>
-<details>
-  <summary><b>Week 3</b>💯</summary>
-  <div markdown="1">
-    <ul>
-    </ul>
-  </div>
-</details>
+- [DB 명세서 & 스키마](https://github.com/boostcamp-2020/IssueTracker-08/issues/15)
+- [API 명세서]()
