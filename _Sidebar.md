@@ -15,9 +15,9 @@
 - [DB 명세서 & 스키마](https://github.com/boostcamp-2020/IssueTracker-08/issues/15)
 - [API 명세서]()
 
-### 🤙팀 약속
-[Ground Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Team-Ground-Rules)  
-[Github Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Github-Rules)
+### 🤙 팀 약속
+- [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Team-Ground-Rules)  
+- [Github Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Github-Rules)
 <details>
   <summary>Code Convention</summary>
   <div markdown="1">
