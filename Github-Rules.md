@@ -14,13 +14,13 @@ body (option)
 
 | Header | Contents |
 | -------- | -------- |
-| feat  | 새로운 기능 추가     | 
-| fix   | 버그 수정     |
-| docs  | 문서 수정     |
-| style | 코드 포맷팅, 코드변경이 없는 경우 |
-| refactor | 코드 리펙토링     |
-| test     | 테스트 코드, 리펙토링 테스트 코드 추가   |
-| chore    | 빌드 업무 수정, 패키지 매니저 수정     |
+| Feat  | 새로운 기능 추가     | 
+| Fix   | 버그 수정     |
+| Docs  | 문서 수정     |
+| Style | 코드 포맷팅, 코드변경이 없는 경우 |
+| Refactor | 코드 리펙토링     |
+| Test     | 테스트 코드, 리펙토링 테스트 코드 추가   |
+| Chore    | 빌드 업무 수정, 패키지 매니저 수정     |
 
 2. commit 단위
 - 기술서의 description 별로 commit을 날리는 것으로 한다
