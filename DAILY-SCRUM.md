@@ -99,3 +99,11 @@
 ### 회고
 - Git 충돌이 제일 싫었는데 막상 겪어보니 더 싫어졌다
 </details>
+
+## Day4 Scrum
+<details>
+  <summary>칭찬하기</summary>
+</details>
+<details>
+  <summary>Scrum</summary>
+</details>
