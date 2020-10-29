@@ -1,13 +1,1 @@
-# Team08
-### Team Rules
-* [Team Ground Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Team-Ground-Rules)
-* [Github Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Github-Rules)
-* [Web 기술 스택 및 설정](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Web-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%84%A4%EC%A0%95)
-* [Javascript 코딩 컨벤션](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Javascript-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-### Project analysis
-* [요구사항 분석](https://docs.google.com/spreadsheets/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?ts=5f966e30#gid=0)
-* [일정](https://docs.google.com/spreadsheets/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?ts=5f966e30#gid=407427368)
-
-### 스크럼
-* [스크럼](https://github.com/boostcamp-2020/IssueTracker-08/wiki/DAILY-SCRUM)
+# sdfsdf
