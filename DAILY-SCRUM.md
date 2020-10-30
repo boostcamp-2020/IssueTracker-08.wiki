@@ -154,3 +154,61 @@
 - 어제 좋은 vscode extension 공유해서 좋았습니다.
 
 </details>
+## Day5 Scrum
+
+<details>
+  <summary>칭찬하기</summary>
+
+### 🐹님 칭찬하기 👏
+
+- 🐳 : 개발 외에도 잘하는 분야도 많으시고 진짜 팔방미인이십니다! 🐹❤🐹🧡🐹💛
+- 🐲 : 일을 할 때 매우 straigh-forward하신 듯 해요~ 말에서 힘이 느껴지능 🐹님~
+- 🐕 : 무슨 일이든 적극적으로 하시고 문서화하고 통합하는 습관이 보기 좋은 것 같아요~ 🐹
+- 🐼 : 부탁하면 바로바로 해결해주시다니.. 지니어스 합니다! 🐹님만 믿고 따를게요~ 
+  </details>
+
+<details>
+  <summary>Scrum</summary>
+
+
+### 어제 한 일
+
+- JS 부서
+  - milestone 관련 API 개발
+  - issue 관련 API 개발
+  - OAuth Github 구현
+  - User DB 생성, 중복 시 이미지 업데이트
+- iOS 부서
+  - IssueListViewController VIP 패턴 적용
+  - IssueList View 작업 및 버그 수정
+  - Bottom Popup view 제작
+  - Git branch conflict 해결
+
+### 오늘 할 일
+
+- 공통
+  - PR, issue 템플릿 지정하기
+  - dev 브랜치에 코드 통합
+  - 버그 수정
+- JS 부서
+  - dev-server 브랜치에 코드 merge
+- iOS 부서
+  - dev-ios 브랜치에 코드 merge
+  - feat-issue에서 보이는 minor한 버그/layout 문제 해결
+
+### 논의 및 결과
+
+- iOS 부서
+  - UIButton과 UILabel을 적절히 활용하자    
+- JS 부서
+  - 필터는 스프린트 2, 이미지 업로드는 스프린트 3에서 API를 개발하기로 함
+  - API 관리는 postman document로 통일하자
+
+### 회고
+
+- 이번 주 진짜 빨리 지나가는 느낌.. 😥😪😅🙃🤪😳
+- 벌써 스프린트1이 끝났다는게 믿기지가 않네요
+- 그룹 프로젝트 시작하면 잠 더 잘 수 있을 줄 알았는데 아니었어요.
+- 시간이 진짜 빠른것 같아요. 협업하는 게 재밌어서 시간 가는지 몰랐어요.
+
+</details>
