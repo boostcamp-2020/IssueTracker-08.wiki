@@ -6,7 +6,7 @@
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-08/blob/master/sprint-ios.md)
 - [WEB](https://github.com/boostcamp-2020/IssueTracker-08/blob/master/sprint-web.md)
 
-### 📃 Documents
+### 📃 문서
 - [DB 명세서 & 스키마](https://github.com/boostcamp-2020/IssueTracker-08/issues/15)
 - [API 명세서]()
 
