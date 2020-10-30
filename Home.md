@@ -28,6 +28,8 @@
 2. feature 별로 브랜치를 나눠서 작업하고, <br/>
    각 feature에 맞는 dev-ios, dev-web, dev-client 중 한 곳에 merge 한다.
 
+![image](https://user-images.githubusercontent.com/13073517/97680754-8c104000-1ada-11eb-9325-234e3bd1bbe8.png)
+
 <br />
 
 ### 🔖 Project analysis
