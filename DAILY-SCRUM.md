@@ -154,6 +154,7 @@
 - 어제 좋은 vscode extension 공유해서 좋았습니다.
 
 </details>
+
 ## Day5 Scrum
 
 <details>
