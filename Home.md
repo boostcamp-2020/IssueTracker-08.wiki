@@ -22,6 +22,14 @@
 
 <br />
 
+### 🚀 Branch Rules
+1. IOS는 dev-ios, Web은 dev-web, dev-client 에서 개발하고, <br/>
+   dev 브랜치는 모두 함께 있을 때 merge(배포) 한다.
+2. feature 별로 브랜치를 나눠서 작업하고, <br/>
+   각 feature에 맞는 dev-ios, dev-web, dev-client 중 한 곳에 merge 한다.
+
+<br />
+
 ### 🔖 Project analysis
 * [요구사항 분석](https://docs.google.com/spreadsheets/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?ts=5f966e30#gid=0)
 * [일정](https://docs.google.com/spreadsheets/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?ts=5f966e30#gid=407427368)
