@@ -1,5 +1,5 @@
 ### 🚀 IssueTracker-08
-- [개요](https://github.com/boostcamp-2020/IssueTracker-08/wiki)
+- [개요 💚](https://github.com/boostcamp-2020/IssueTracker-08/wiki)
 
 ### 🔖 기획서
 - [요구사항 분석](https://docs.google.com/spreadsheets/u/1/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?usp=sharing)
