@@ -14,7 +14,7 @@
 
 <br />
 
-### 🚀 Team Rules
+### 📌 Team Rules
 * [Team Ground Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Team-Ground-Rules)
 * [Github Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Github-Rules)
 * [Web 기술 스택 및 설정](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Web-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%84%A4%EC%A0%95)
@@ -22,7 +22,7 @@
 
 <br />
 
-### 🚀 Branch Rules
+### 📌 Branch Rules
 1. IOS는 dev-ios, Web은 dev-web, dev-client 에서 개발하고, <br/>
    dev 브랜치는 모두 함께 있을 때 merge(배포) 한다.
 2. feature 별로 브랜치를 나눠서 작업하고, <br/>
