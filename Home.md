@@ -32,3 +32,8 @@
 > 애자일 방법론을 도입하고 있습니다. <br/>
 > 15분만에 핵심만 전달하고자 합니다 🥰
 * [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-08/wiki/DAILY-SCRUM)
+
+<br />
+
+### 📃 피어세션
+* [피어세션 정리](https://github.com/boostcamp-2020/IssueTracker-08/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
