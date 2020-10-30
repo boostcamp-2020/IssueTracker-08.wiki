@@ -39,3 +39,9 @@
 * [피어세션 정리](https://github.com/boostcamp-2020/IssueTracker-08/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 
 <br />
+
+
+### 🤪 회고
+* [회고 정리](https://github.com/boostcamp-2020/IssueTracker-08/wiki/%ED%9A%8C%EA%B3%A0)
+
+<br />
