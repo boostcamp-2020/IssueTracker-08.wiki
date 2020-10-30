@@ -1,7 +1,13 @@
-# Back-end
+# Back-end 🔥
 
-* node.js
-* database : MySQL 5.7.31
+### 기술스택
+- Back-end: `Node.js`, `Express.js`, `MySQL2`, `Oauth`
+- database: `MySQL 5.7.31`
+- infra: `Naver Cloud Platform`
+- linter: `Eslint`, `prettier`
+- collaboration tool: `Github`, `Slack`
+
+<br />
 
 ###  폴더 구조
 - `api` : API 로직 처리
@@ -10,10 +16,10 @@
     - `폴더명/이름.service.js` : 실제 Datebase와 연결 & query 수행 후 결과 리턴 
     - `utils` : query문, success/fail format 등 공통적으로 사용되는 부분 모아둔 디렉토리 
 
-# Front-end
+<br />
 
-* react
-
+# Front-end 🔥
+* Front-end: `Babel`, `Webpack`, `React`, `styled-component`
 * css : `SCSS`
 
 * webpack & babel 설정
@@ -22,7 +28,9 @@
   
   ```
 
-# VS Code Extension Setting
+<br />
+
+# VS Code Extension Setting 🔥
 
 * **Prettier**
 
