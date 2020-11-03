@@ -258,3 +258,60 @@
 ### 회고
 
 </details>
+
+## Day7 Scrum
+
+<details>
+  <summary>칭찬하기</summary>
+
+### 🐼님 칭찬하기 👏
+- 🐲 : 매일 7시가 넘어도 열심히 하시고~ 언제나 든든합니다 🐼
+- 🐹 : 카리스마 센터 🐼님! 저희 조의 든든한 기둥이 되어주셔서 감사합니다. 얼굴, 성격, 코딩능력 모두 갖춘 이 시대의 완벽한 남자😉
+- 🐕 : 항상 열정적으로 하시면서 겸손하시기까지 한 이기적인 개발자 ㅋㅋ 본 받고 싶어요.
+
+</details>
+
+<details>
+  <summary>Scrum</summary>
+
+### 어제 한 일
+- 공통
+    - 깃헙, PR 이슈 템플릿 정하기
+    - 스프린트2 역할 분배
+    - 스프린트2 이슈 만들기
+
+- JS 부서
+    - 프론트 프로젝트 생성
+    - 웹팩, 바벨 설정하기
+    - 기초 틀 구축(scss 적용 및 폴더 구조 설계)
+
+- iOS 부서
+    - IssueList Router 생성
+        - Filter controller 데이터 전달
+    - buttom card view 생성
+    - IssueList 목록화면 완성
+    
+### 오늘 할 일
+
+- JS 부서
+    - 프론트 로그인 페이지 구현
+    - JWT token 생성 및 인증 구현
+    - 로그인 상태에 따른 화면 요소 변화
+    - 이슈 목록 화면 구축
+    - 컴포넌트 만들기(어떤거라도)  
+
+- iOS 부서
+    - Modern CollectionView로 바꾸기
+        - Swipe cell 구현
+        - Editing mode 구현
+        - Tableview와 같은 인터페이스로 만들기
+    - closeIssue Data Get
+
+### 논의 및 결과
+- 필터는 어떻게 하지?!
+
+
+### 회고
+-  
+
+</details>
