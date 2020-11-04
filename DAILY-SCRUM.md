@@ -310,7 +310,66 @@
 ### 논의 및 결과
 - 필터는 어떻게 하지?!
 
+</details>
+
+## Day8 Scrum
+
+<details>
+  <summary>칭찬하기</summary>
+
+### 🐲님 칭찬하기 👏
+- 🐼 : 매일 필요한 자료들을 빨리빨리 구해주셔요! 언제나 도움되는 🐲님!!
+- 🐹 : 🐲님 항상 긍정적이셔서 너무 좋은 것 같아요 ㅎㅎ 🐲님을 보고 있으면 저까지 기분이 좋아집니당🥰
+- 🐕 : 🐲님 항상 밝으셔서 보기 좋습니다. 항상 활력을 주셔서 감사합니다~
+
+</details>
+
+<details>
+  <summary>Scrum</summary>
+
+### 어제 한 일
+
+- JS 부서
+    - [Backend] JWT token 생성 및 인증 구현 (완료)
+        - 실제 적용은 ios & web 개발이 어느정도 완료되면 적용할 예정
+    - [Server] npm & node 이슈 해결 (완료)
+        - 해결 방법: ncloud 서버 재시작 & npm 재설치 & project clone 재진행
+    - [Frontend] 환경변수 설정 및 scss color 규칙 설정 (완료)
+    - [Document] Postman API 문서화 (진행 중)
+        - [Issue & Comment API](https://documenter.getpostman.com/view/10085882/TVYNYF44#b5e26198-7c6d-4148-830b-19552dc47f41)
+            - Issue랑 Comment API 관련 문서에요~!
+            - 부족한 부분 말씀해주시면 추가하겠습니다.
+        -  [Milestone API](https://web.postman.co/collections/13282124-a34d795b-ef34-4a43-82b9-463975a691dd?version=latest&workspace=6919cdf6-0cef-48d6-8f13-35752f3b7ca8)
+
+- iOS 부서
+    - Modern UICollectionView를 활용한
+        - Swipe cell : cell swipe 시 close와 delete 버튼이 나타남
+        - Accessory를 활용한 다중 선택 화면
+    
+### 오늘 할 일
+
+- JS 부서
+    - [Frontend] React 공부
+        - Router
+        - Hook
+        - State
+    - [Frontend] 로그인 상태에 따른 화면 요소 변화
+    - [Frontend] 이슈 목록 화면 구축
+    - [Backend] milestone get API 수정하기
+
+- iOS 부서
+    - PopUp View 재활용
+        - 마일스톤이거나 레이블 판정
+    - Color Picker 기능
+        - reload 버튼, 색 설정 기능
+    - Edit mode일 때 필요한 변경 사항 적용
+    - 서버에 변경사항 업데이트 시도
+        - Post, Put, Delete 시도
+
+### 논의 및 결과
+- 업데이트(삭제, 생성 등)는 어떻게 하면 되나요? : Issue & Comment API 참고하면 수정 해놓음
 
 ### 회고
-
+- 프론트 개발을 먼저 진행하면서 React 개념을 공부하려고 했는데, 어느정도의 기초 지식을 더 공부하고 프론트 개발을 진행해야 됨을 느꼈다.
+- 필요한 자료가 충분하지 않을 때의 답답함은 이루 말할 수 없다.
 </details>
