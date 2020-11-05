@@ -375,3 +375,82 @@
 - 프론트 개발을 먼저 진행하면서 React 개념을 공부하려고 했는데, 어느정도의 기초 지식을 더 공부하고 프론트 개발을 진행해야 됨을 느꼈다.
 - 필요한 자료가 충분하지 않을 때의 답답함은 이루 말할 수 없다.
 </details>
+
+## Day9 Scrum
+
+<details>
+  <summary>칭찬하기</summary>
+
+### 🐳님 칭찬하기 👏
+- 🐼 : 🐳님 늦은 시간까지 회의가 있어도 적극적으로 참여해주셔서 감사합니다! 
+- 🐹 : 밤늦게까지 적극적으로 참여해주시는 모습 좋습니다🥰 항상 PR에 댓글도 적극적으로 달아주셔서 너무 좋아요💗! 🐳님 리뷰보면 기분이 늘 좋아집니다😍
+- 🐕 : 🐳님, 어떤 얘기도 귀담아들어주시고 적극적인 모습이 너무 좋아요. 계속 이렇게 협업할 수 있으면 좋겠습니다~
+- 🐲 : 작은 일에도 항상 '고맙습니다~'라고 말씀해주시는 🐳님 덕분에 저도 더 '잘' 내 마음을 표현하는 마음을 배워나가는 것 같아요~
+</details>
+
+<details>
+  <summary>Scrum</summary>
+
+## 수정할 API 목록
+> 목요일 날 한 번에 수정후 금요일 재배포 계획
+- [ ] [Backend] milestone get API 수정하기
+- [ ] [Backend] 모든 사용자(Assignee) 반환해주는 API 제작하기
+- [ ] [Backend] Github 가입시 새로운 user 생성시 imageURL 문제 고치기
+- [ ] [Backend] label get API 만들기
+- [ ] [Backend] 로그인 callback 고치기
+- [ ] [Backend] status -> fail만 넘기기
+    - 전부 다 고치기
+- [ ] [Backend] 로그인 여부 반환하는 API 만들기
+
+### 어제 한 일
+- JS 부서
+    - [Frontend] React 공부
+        - Router
+        - Hook
+        - State
+    - [Frontend] 프로젝트 구조 변경
+    - [Frontend] 프로젝트에 React Router 적용
+    - [Frontend] 프로젝트에 `styled-components` 적용 (CSS-in-JS)
+    - [Backtend] Readme에 각 API 문서 작성해서 링크 업데이트
+    - [Frontend] 메인 화면 틀 구축
+    - [Frontend] 전체 라우터 및 페이지 틀 구축
+
+- iOS 부서
+    - Label View, Milestone View Modern UICollectionView 변경
+        - Layout을 적용시켜 Swipe cell 추가
+        - Swipe cell : 삭제 기능 추가
+    - PopUp View 변경
+        - 기존에 있던 Router를 제거하고 prepare로 데이터 전달
+        - delegate을 통해 dismiss시 데이터 전달
+        - Label, Milestone add, delete 기능 추가
+    - Color Picker 적용
+        - 라벨 클릭 시, Color picker 화면 표시
+        - picker delegate 등록하여 선택한 colorDidfinish 함수 이용
+        - 랜덤 버튼을 통해 random color 기능 추가
+        - 글자를 입력 후, HexToString을 통해 color 추출
+
+### 오늘 할 일
+
+- JS 부서
+    - [Frontend] 이슈 목록
+        - 메인화면 버튼 클릭에 따른 페이지 이동
+        - 이슈 목록 체크 박스 기능 개발
+        - 이슈 목록 조회 기능 개발
+    - [Backend] API 일부 수정 및 추가
+        - error 시 return 결과 수정
+        - milestone get API 수정하기
+        - Github 가입시 새로운 user 생성시 imageURL 문제 고치기
+        - label get API 만들기
+        - 로그인 callback 고치기
+        - status -> fail만 넘기기
+        - 로그인 여부 반환하는 API 만들기
+- iOS 부서
+    - Label, Milestone 관련 된 기능 완성
+    - dev-iOS 브랜치에 merge 후 발생하는 충돌 해결
+        - dev-iOS에서 merge 해야하는 브랜치 : feat-issue-ios, feat-label, feat-milestone
+    - Sign-in 기능 구현
+
+### 논의 및 결과
+- 각자 브랜치 개발 완료되면 feat 브랜치 제거하기
+
+</details>
