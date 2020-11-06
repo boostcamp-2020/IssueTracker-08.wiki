@@ -454,3 +454,68 @@
 - 각자 브랜치 개발 완료되면 feat 브랜치 제거하기
 
 </details>
+
+
+## Day10 Scrum
+
+<details>
+  <summary>칭찬하기</summary>
+
+### 🐹님 칭찬하기 👏
+- 🐼 : 🐹님 언제나 밝게 웃어서 팀 분위기를 좋게 만들어주세요! 궁금한거 물어보면 웃으면서 대답해주시고! 이번주도 좋았습니다!!
+- 🐳 : 이번주 공부랑 코딩을 병행했어야했는데, 공부하신 것도 공유 너무 잘해주시구, FE도 너무 예쁘게 만들어주셔서 이번 주도 반했습니댜! 🤸‍♀️💌💖
+- 🐕 : 
+- 🐲 : 🐹님이 웃음을 잃는 날은 세상이 망할 듯요. 절대 오지 않을 듯한ㅎㅎ 귀엽게 웃으시니 🐹님을 제가 아주 귀엽게 보고 있습니다. 쏘큣 
+</details>
+
+<details>
+  <summary>Scrum</summary>
+
+### 어제 한 일
+- JS 부서
+    -  [Backend] API 추가 개발
+        - 이슈에 Comment 사용자의 이름 외에 이미지 url, id 추가 반환해주기
+        - 모든 사용자(Assignee) 반환해주는 API 제작하기
+        - milestone get API 수정하기
+        - status -> fail인 경우 status 값만 넘기기
+            - 모든 API 전부 다 고치기
+        - 이슈 삭제하기
+        - Github 가입시 새로운 user 생성시 imageURL 문제 고치기
+        - 로그인 여부 반환하는 API 만들기
+        - label get API 만들기
+    - [Frontend] 개발
+        - 이슈 목록 기초 UI 구축
+        - 이슈 목록 메뉴에 따른 화면 전환 및 MenuButton 컴포넌트화
+        - 이슈 등록 기능 구현(백엔드 연동 포함)
+
+- iOS 부서
+    - Issue List에서 issue close 및 다중선택 화면에서 n개의 issue close
+    - Issue Detail VIP 패턴 제작
+        - 데이터를 받아와 present를 하기 위해 패턴 제작
+    - Issue Detail Get 처리
+        - 해당하는 id 값을 Router로 통해 받아와 Get 요청
+        - 현재 시간과 createAt 시간 차이를 만들어 표시
+        - 처음 content는 collection Cell 0번째 주소로 reload Data 처리
+    - CardView 제작
+        - ControllerView Xib를 통해 handler View, display View 제작
+        - Pan과 Tap에 따른 애니메이션 제작
+        - Xib 내에서 레이아웃 적용
+        - 현재 detail Controller 쪽에서 CardView 구현되어 있어 추후에 나눌 예정 
+
+
+### 오늘 할 일
+
+- JS 부서
+    - 브랜치 머지 (master <- dev <- dev-server, dev-client)
+    - 프론트 배포
+    - 백엔드 배포
+- iOS 부서
+    - 브랜치 머지(master <- dev <- dev-ios <- feat-issue-ios, feat-label, feat-milestone)
+    - 배포
+
+### 회고
+- 🐕님이 `history.goback()` 보고..... 아재개그를 ..... 잊을 수 없습니다.....
+    ㄴ 저도 잊을 수.. 없습니다 ㅎㅎㅎㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ재밌었어욬ㅋㅋㅋㅋㅋㅋㅋㅋ
+    ㄴ 새벽코딩은 해로운 걸로....
+
+</details>
