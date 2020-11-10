@@ -555,3 +555,54 @@
 - 구현한 기능들을 보니 엄청난 Error들이...
 
 </details>
+
+
+## Day12 Scrum
+<details>
+  <summary>칭찬하기</summary>
+
+### 🐲님 칭찬하기 👏
+- 🐹 : 밤늦게까지 열심히하시는 모습 보기 좋습니다💗👍 항상 zoom 거실(?)지나갈 때마다 환하게 인사해주셔서 덕분에 늘 즐거워요😁
+- 🐳 : 🐲님 몸상하실까봐 걱정됩니다 ㅠㅠ 개발 열심히 하시는 모습 너무 멋지쟈나쟈나! 그치만 건강이 1순위에용💕 잠 주무시면서 개발하세요!!!!!!!!
+- 🐕 : 🐲님 개발도 좋지만 건강도 챙기시면서 하면 좋을 것 같아요. 열정적인 모습 너무 칭찬해요!
+- 🐼 : 몸 관리잘하셔야해요 ㅠㅠ 학습보단 몸이 우선이에요!! 충분히 주무시고 우리 중간에 휴식시간 많이 갖도록 해요..
+
+</details>
+<details>
+  <summary>Scrum</summary>
+
+### 어제 한 일
+
+- JS 부서
+    - 스프린트3 역할 분배 및 이슈 생성
+    - Github login FE에서 code 받아 BE로 요청 보내기
+    - [FE] 이슈 생성 assignee tab UI만.. 구현
+    - [FE] 마일스톤 및 라벨 조회 기초 화면 구축
+        - 상단바 및 Container 구축
+        - 레이블 컴포넌트 구현
+    - [FE] issue list 화면 디자인
+        - open된 이슈 불러옴
+- iOS 부서
+    - 주말에 학습한 내용 합치기
+    - Popup View Error 수정
+        - 특정 UIColor 안들어가는 문제
+        - DateTime Picker를 이용하여 날짜 입력
+    - 검색 기능 구현
+    - 마크다운 구현
+    - Signin Data 출력
+
+### 오늘 할 일
+
+- JS 부서
+    - [FE] 전체 레이블 목록 불러오기
+    - [FE] Label Delete 버튼구현
+    - [FE] issue list 이벤트 추가하기
+    - [BE] Github Login 유저 정보 중복 조회 후 JWT 토큰 생성
+- iOS 부서
+    - 이슈 List Cell 레이아웃 수정
+    - 이슈 필터 가능한 부분 구현
+    - Milestone 수정하기
+    - menu controller로 insert photo
+
+</details>
+
