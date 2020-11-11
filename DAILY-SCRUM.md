@@ -657,7 +657,7 @@
     - IssueDetail Edit 화면 이동 및 수정 기능 구현
 
 ### 논의 및 결정사항
-- request시 모든 header에 token 값 넣어주기
+- request시 필요한 부분은 token 넣기
 - 로그인 시 jwt, user_id 값 넘겨주기
 - apple 로그인 API 개발
 - issue 관련 부분 API에 user_id 값 추가해주기
