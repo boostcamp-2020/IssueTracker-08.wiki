@@ -606,3 +606,64 @@
 
 </details>
 
+## Day13 Scrum
+<details>
+  <summary>칭찬하기</summary>
+
+### 🐳 님 칭찬하기 👏
+- 🐹 : 항상 PR을 꼼꼼하게 올려주셔서 좋습니다👍❤ 저도 🐳님 PR보고 좀 더 자세하게 쓰려고 신경쓰게 되는 것 같아요~ 감사합니다😆
+- 🐲 : 예지님이 백엔드 꽉 잡고 있으신건가여...ㅎㅎ iOS에서 어떤 API 요청이 와도 할 수 있다고 말하는 예지님은 대체 ㄷㄷㅋㅋㅋ므시따아~
+- 🐕 : 예지님이 있어서 백엔드 걱정이 없고, 디버깅도 잘하시고 저희 팀이어서 감사합니다. 👍
+- 🐼 : 부탁하면 바로바로 백앤드 수정해주시니 항상 믿고 따르면 되는거죠? ㅋㅋ 남은 기간에도 부탁드릴게용 짱짱😄
+
+</details>
+<details>
+  <summary>Scrum</summary>
+
+### 어제 한 일
+
+- JS 부서
+    - [FE&BE] 프론트에서 code를 :8000/auth/github (서버 배포 x) 으로 보내면
+      백엔드에서 JWT 토큰 반환, 반환 받은 토큰을 로컬스토리지에 저장 
+    - [FE] 로그인 상태에 따른 메인 라우터 변화 개발
+    - [FE] Milestone 및 Label 전체 틀 구축
+    - [FE] Issue List 구현 중
+        - open된 이슈 수, closed 된 이슈 수 보여 줌
+        - DB에 저장된 Author 정보 출력
+        -  현재 화면에 보이는 시간과 이슈가 생성된 시간의 차를 계산하는 함수 구현
+
+- iOS 부서
+    - IssueDetail Markdown으로 표시
+    - 텍스트 뷰를 클릭할 때 키보드에 가려지지 않도록 조정
+        - view y좌표, bottom constraint 조정
+    - Issue Filter 기능 추가
+        - on/off 스위치를 이용해 open/close issue reload
+        - 나머지 필터는 navigation Button으로 추가
+    - Milestone 진행률 추가(Milestone Scene 완성)
+
+### 오늘 할 일
+
+- JS 부서
+    - [FE] Label delete, new, cancel, edit 기능 구현
+    - [FE] issue Detail Page DB 값으로 할당
+    - [FE] tab 기능 구현 (modal, DB데이터 갖고오기)
+    - [FE] issue list 이벤트 추가
+    - [BE] API 수정하기
+
+- iOS 부서
+    - 입력 화면있는 곳 모두 키보드 해제 구현
+    - UIMenuController  확인
+    - Filter 버튼 수정 후 context menu로 filter 구현
+    - IssueDetail Edit 화면 이동 및 수정 기능 구현
+
+### 논의 및 결정사항
+- request시 모든 header에 token 값 넣어주기
+- 로그인 시 jwt, user_id 값 넘겨주기
+- apple 로그인 API 개발
+- issue 관련 부분 API에 user_id 값 추가해주기
+
+### 회고
+- 레이아웃이 너무 힘들게 합니다..
+
+</details>
+
