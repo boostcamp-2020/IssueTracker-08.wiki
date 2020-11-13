@@ -721,7 +721,7 @@
 
 </details>
 
-## Day14 Scrum
+## Day15 Scrum
 <details>
   <summary>칭찬하기</summary>
 
